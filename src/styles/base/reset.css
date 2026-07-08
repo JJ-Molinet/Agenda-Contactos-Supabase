@@ -1,0 +1,33 @@
+/* ============================================================
+ * reset.css
+ * Reset/normalize mínimo: caja, márgenes, comportamiento
+ * coherente entre navegadores.
+ * ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-texto);
+  font-family: var(--fuente-base);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}

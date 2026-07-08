@@ -1,0 +1,87 @@
+/* ============================================================
+ * list.css
+ * Listas de la app:
+ *   - .lista-contactos: lista de contactos (panel izquierdo)
+ *   - .lista-datos:     lista de datos del contacto (panel derecho)
+ * ============================================================ */
+
+.lista-contactos,
+.lista-datos {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lista-datos {
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+/* ===== Item de contacto ===== */
+
+.contacto-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: var(--color-card);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+}
+
+.contacto-item.activo {
+  background: var(--color-activo);
+  border-color: var(--color-primario);
+}
+
+.contacto-nombre {
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.contacto-id {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: normal;
+}
+
+/* ===== Item de dato de contacto ===== */
+
+.dato-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  background: #fafbfc;
+}
+
+.dato-contenido {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* ===== Detalle: header dentro del card ===== */
+
+.detalle header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.detalle h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}

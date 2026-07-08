@@ -1,0 +1,53 @@
+/* ============================================================
+ * alert.css
+ * Mensajes de estado (ok / error / vacío) y la alerta
+ * persistente de "Supabase no configurado".
+ * ============================================================ */
+
+.msg {
+  margin: 10px 0 0;
+  font-size: 0.88rem;
+  padding: 6px 10px;
+  border-radius: var(--radio-sm);
+  color: var(--color-muted);
+}
+
+.msg.ok {
+  background: var(--color-msg-ok-bg);
+  color: var(--color-msg-ok-fg);
+}
+
+.msg.error {
+  background: var(--color-msg-error-bg);
+  color: var(--color-msg-error-fg);
+}
+
+.msg.vacio {
+  background: var(--color-msg-vacio-bg);
+  color: var(--color-muted);
+}
+
+/* Mensaje de error inline de un campo del form */
+.error {
+  color: var(--color-peligro);
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+/* Banner de alerta persistente (típicamente arriba de la app) */
+.alerta {
+  background: var(--color-alerta-bg);
+  border: 1px solid var(--color-alerta-borde);
+  color: var(--color-alerta-fg);
+  padding: 12px 16px;
+  border-radius: var(--radio-lg);
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+}
+
+.alerta code {
+  background: var(--color-alerta-code-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.85em;
+}

@@ -1,0 +1,51 @@
+/* ============================================================
+ * variables.css
+ * Design tokens del proyecto. Centraliza colores, espacios,
+ * tipografía y sombras. Cualquier ajuste visual parte de aquí.
+ * ============================================================ */
+
+:root {
+  /* Paleta */
+  --color-bg:                #f4f6fb;
+  --color-card:              #ffffff;
+  --color-texto:             #1f2937;
+  --color-muted:             #6b7280;
+  --color-borde:             #e5e7eb;
+  --color-activo:            #eff6ff;
+  --color-tab-bg:            #f3f4f6;
+
+  /* Acciones */
+  --color-primario:          #2563eb;
+  --color-primario-hover:    #1d4ed8;
+  --color-peligro:           #dc2626;
+  --color-peligro-hover:     #b91c1c;
+  --color-exito:             #16a34a;
+
+  /* Tipos de dato de contacto (badges) */
+  --color-tipo-personal:     #16a34a;
+  --color-tipo-trabajo:      #2563eb;
+  --color-tipo-casa:         #d97706;
+
+  /* Estados / mensajes */
+  --color-msg-ok-bg:         #dcfce7;
+  --color-msg-ok-fg:         #166534;
+  --color-msg-error-bg:      #fee2e2;
+  --color-msg-error-fg:      #991b1b;
+  --color-msg-vacio-bg:      #f3f4f6;
+  --color-alerta-bg:         #fef3c7;
+  --color-alerta-borde:      #fbbf24;
+  --color-alerta-fg:         #92400e;
+  --color-alerta-code-bg:    rgba(0, 0, 0, 0.06);
+
+  /* Forma */
+  --radio-sm: 6px;
+  --radio-md: 8px;
+  --radio-lg: 10px;
+
+  /* Sombra */
+  --sombra-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --sombra-md: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+
+  /* Tipografía */
+  --fuente-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}

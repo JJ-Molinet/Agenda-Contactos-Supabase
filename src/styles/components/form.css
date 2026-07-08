@@ -1,0 +1,47 @@
+/* ============================================================
+ * form.css
+ * Estilos de los formularios: campo, label, input, select,
+ * mensajes de error inline, encabezado del form.
+ * ============================================================ */
+
+.form h2,
+.form h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--color-muted);
+}
+
+.campo input,
+.campo select {
+  padding: 8px 10px;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-sm);
+  font-size: 0.95rem;
+  background: white;
+  font-family: inherit;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: 2px solid var(--color-primario);
+  outline-offset: 1px;
+}
+
+.ayuda {
+  margin: -4px 0 12px;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  font-style: italic;
+}

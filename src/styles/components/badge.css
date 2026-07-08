@@ -1,0 +1,27 @@
+/* ============================================================
+ * badge.css
+ * Etiqueta pill usada para distinguir el tipo de dato de
+ * contacto: Personal, Trabajo o Casa.
+ * ============================================================ */
+
+.badge {
+  background: var(--color-primario);
+  color: white;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dato-item.tipo-personal .badge {
+  background: var(--color-tipo-personal);
+}
+
+.dato-item.tipo-trabajo .badge {
+  background: var(--color-tipo-trabajo);
+}
+
+.dato-item.tipo-casa .badge {
+  background: var(--color-tipo-casa);
+}

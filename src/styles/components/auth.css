@@ -1,0 +1,65 @@
+/* ============================================================
+ * auth.css
+ * Pantalla de login/registro: wrapper centrado, card del
+ * formulario, tabs (Iniciar sesión / Registrarse).
+ * ============================================================ */
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  background: var(--color-card);
+  border-radius: var(--radio-lg);
+  box-shadow: var(--sombra-md);
+  padding: 28px 24px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-card h1 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.auth-card .sub {
+  margin: 0 0 18px;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* ===== Tabs (Login / Registro) ===== */
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--color-tab-bg);
+  padding: 4px;
+  border-radius: var(--radio-md);
+  margin-bottom: 16px;
+}
+
+.tab {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 8px 10px;
+  border-radius: var(--radio-sm);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.tab.activa {
+  background: white;
+  color: var(--color-texto);
+  box-shadow: var(--sombra-sm);
+}

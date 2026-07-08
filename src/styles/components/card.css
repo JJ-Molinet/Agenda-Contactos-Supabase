@@ -1,0 +1,22 @@
+/* ============================================================
+ * card.css
+ * Caja blanca con borde redondeado y sombra sutil.
+ * Usada como contenedor de formularios, listas, detalle, etc.
+ * ============================================================ */
+
+.card {
+  background: var(--color-card);
+  border-radius: var(--radio-lg);
+  box-shadow: var(--sombra-md);
+  padding: 18px;
+}
+
+/* Variante vacía del detalle (cuando no hay contacto seleccionado) */
+.vacio-det {
+  text-align: center;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}

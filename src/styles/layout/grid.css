@@ -1,0 +1,23 @@
+/* ============================================================
+ * grid.css (layout)
+ * Layout en grilla de 2 columnas (lista + detalle) y
+ * stack vertical de bloques dentro de cada columna.
+ * ============================================================ */
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

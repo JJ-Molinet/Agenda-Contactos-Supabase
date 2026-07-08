@@ -1,0 +1,24 @@
+/* ============================================================
+ * index.css
+ * Entry point del sistema de estilos.
+ * Importa en orden: tokens → base → layout → componentes.
+ * ============================================================ */
+
+/* 1) Design tokens (deben ir PRIMERO para que las variables existan) */
+@import "./base/variables.css";
+
+/* 2) Reset y estilos base del documento */
+@import "./base/reset.css";
+
+/* 3) Layout principal de la app */
+@import "./layout/app.css";
+@import "./layout/grid.css";
+
+/* 4) Componentes (orden alfabético para estabilidad) */
+@import "./components/auth.css";
+@import "./components/alert.css";
+@import "./components/badge.css";
+@import "./components/button.css";
+@import "./components/card.css";
+@import "./components/form.css";
+@import "./components/list.css";
